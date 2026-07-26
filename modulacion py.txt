@@ -1,0 +1,41 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. Todos los derechos reservados.
+
+Instale la versión más reciente de PowerShell para obtener nuevas características y mejoras. https://aka.ms/PSWindows
+
+PS C:\Users\admin> py
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+...
+... plt.figure(figsize=(10,4))
+... plt.plot(t, senal_ruidosa)
+... plt.title("Señal Modulada con Ruido")
+... plt.xlabel("Tiempo")
+... plt.show()
+...
+... # =====================================
+... # DISTORSIÓN
+... # =====================================
+...
+... distorsion = np.clip(senal_am,-0.8,0.8)
+...
+... plt.figure(figsize=(10,4))
+... plt.plot(t, distorsion)
+... plt.title("Señal con Distorsión")
+... plt.show()
+...
+... # =====================================
+... # ATENUACIÓN
+... # =====================================
+...
+... atenuacion = 0.5
+... senal_atenuada = atenuacion * senal_am
+...
+... plt.figure(figsize=(10,4))
+... plt.plot(t, senal_atenuada)
+... plt.title("Señal Atenuada")
+... plt.show()
+...
+>>>
+>>>
+>>>
